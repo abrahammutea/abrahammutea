@@ -1,20 +1,39 @@
 # Hi, I'm Abraham Mutea 👋
 
-**Full-Stack Software Engineer • MEL & Information Management Systems Specialist • ICT Operations Lead**  
-Founder at **[Enkishaa Ltd](https://enkishaa.co.ke)** • Based in **Nairobi, Kenya (EAT / UTC+3)**
+**Full-Stack Software Engineer • ICT & MEL Systems Specialist • Founder at [Enkishaa Ltd](https://enkishaa.co.ke)**  
+📍 **Nairobi, Kenya (EAT / UTC+3)** • 🎓 **MSc Information Technology (In Progress)** • 💼 **7+ Years in Enterprise & NGO Tech**
 
-I build secure, audit-ready web platforms, payment/API integrations, GIS & M&E data systems, and offline-resilient field applications—combining **7+ years of enterprise/NGO ICT experience (MSc IT)** with production full-stack engineering.
+I build secure, audit-ready web platforms, payment/API integrations, GIS & M&E data systems, and enterprise IT infrastructure—combining **7+ years of NGO/humanitarian ICT & MERL leadership** with production full-stack software engineering.
 
-> 🌍 **Remote Collaboration:** Strong overlap with **EMEA / UK / EU / East Africa** business hours and global async teams. Open to remote roles in **Full-Stack Engineering (Laravel / TypeScript)**, **MEL & Information Management Systems**, and **Solutions / Application Support Engineering**, as well as select technical consultancies.
+> 🌍 **Remote Collaboration:** Strong workday overlap with **EMEA / UK / EU / East Africa** and global async teams. Open to remote roles in **Full-Stack Engineering (Laravel / TypeScript)**, **MEL & Information Management Systems**, and **Solutions / Application Support Engineering**, as well as select technical consultancies.
 
 ---
 
-### Core Disciplines
+### Professional History
 
-* **Full-Stack & Systems Engineering:** PHP / Laravel 12, TypeScript / Node.js / Express / React 19, Python / FastAPI, SQL (MySQL, SQLite, PostgreSQL), Redis — with a focus on server-enforced RBAC, append-only audit trails, SSRF protection, and predictable state machines.
-* **FinTech, Telco & CivicTech Integrations:** Safaricom Daraja M-Pesa (STK Push, C2B/B2C, idempotent webhook reconciliation), Africa's Talking USSD gateways, FreeRADIUS & MikroTik RouterOS automation, and World Bank ESMF grievance workflows.
-* **MEL, GIS & Field Data Systems:** KoboToolbox / Kobo Collect / ODK, Power BI, Veritree, Leaflet GIS spatial dashboards, socio-economic survey pipelines, and impact monitoring for humanitarian & reforestation programs.
-* **Enterprise ICT Operations:** Microsoft 365, Google Workspace, Active Directory, servers, networking, VPN, VoIP, cybersecurity, incident management, and disaster recovery.
+* **IT and Communications Officer — Center for Rights Education and Awareness (CREAW Kenya)** · *Jul 2024 – Present · Nairobi, Kenya*  
+  Lead IT operations, vendor/procurement management, and ICT governance (policies, SOPs, Service Catalogues, SLAs, and disaster recovery). Administer networks, servers, and endpoints across CREAW offices while designing internal ICT tools for HR, Finance, Access to Justice, Communications, and MERL units.
+* **Founder & Principal Systems Engineer — [Enkishaa Limited](https://enkishaa.co.ke)** · *Nairobi, Kenya*  
+  Architect and deliver production web platforms, mobile apps, Safaricom Daraja M-Pesa & USSD integrations, FreeRADIUS/RouterOS billing systems, and applied AI/RAG workflows for institutions and businesses across East Africa.
+* **IT Officer — Plan International** · *Mar 2024 – Jun 2024 · Kisumu, Kenya*  
+  Delivered IT infrastructure, VPN/router administration, disaster recovery backups, asset management, and ICT platform support across Programs, Finance, HR, and M&E teams at regional offices and field sites.
+* **Impact Coordinator & IT Officer — Earthlungs Reforestation Foundation** · *Nov 2023 – Feb 2024 · Mombasa, Kenya*  
+  Combined end-to-end IT operations, security audits, and disaster recovery with designing and overseeing socio-economic impact surveys, data quality assurance, statistical analysis, and stakeholder reporting.
+* **IT & Livelihood Officer** *(Sep 2022 – Sep 2023)* · **Social Economic Survey Assistant** *(Feb 2022 – Sep 2022)* · **Monitoring & Evaluation Assistant** *(Nov 2020 – Feb 2022)* — **Eden Reforestation Projects** · *Limuru, Kenya*  
+  Progressed across three roles: managed LAN/WLAN infrastructure, Microsoft 365, and backups; configured field tablets and drones for reforestation mapping; wrote PHP scripts for data conversion and analysis; and trained field teams on Kobo Collect / survey pipelines.
+* **Part-time Lecturer — Kabarak University** · *Sep 2020 – Feb 2022 · Nakuru, Kenya*  
+  Lectured Computer Science and Information Technology courses at diploma and certificate levels.
+* **Software Developer — Optic Technologies** · *Mar 2020 – Sep 2020 · Nairobi, Kenya*  
+  Built PHP/Laravel backend web applications, optimized complex SQL queries for data validation and bulk updates, integrated third-party payment gateway APIs, and managed server/domain migrations across the SDLC.
+* **Graduate IT Intern — Plan International** · *Aug 2017 – Aug 2018 · Kilifi, Kenya*  
+  Supported LAN/WLAN infrastructure, Office 365, domain workstations, and IT policy rollout, maintaining 99% uptime across field sites.
+
+---
+
+### Education
+
+* **Masters in Information Technology** — Kabarak University *(Jan 2024 – Present)*
+* **BBIT, Business and Information Technology** — Meru University *(2013 – 2016)*
 
 ---
 
@@ -33,15 +52,16 @@ I build secure, audit-ready web platforms, payment/API integrations, GIS & M&E d
 
 ### Technical Toolkit
 
-* **Backend & APIs:** PHP, Laravel, TypeScript, Node.js, Express, Python, FastAPI, REST APIs, Webhooks, USSD
-* **Frontend & Mobile:** React, Vite, Tailwind CSS, Kotlin, Jetpack Compose, Flutter, React Native (Expo)
-* **Data, MEL & GIS:** SQL, MySQL, SQLite, Redis, Power BI, KoboToolbox / ODK, Veritree, Leaflet GIS
-* **Infrastructure & Security:** Linux, Microsoft 365, Active Directory, FreeRADIUS, MikroTik RouterOS, RBAC, 2FA, AES-256, Disaster Recovery
+* **Backend & APIs:** PHP, Laravel, TypeScript, Node.js, Express, Python, FastAPI, REST APIs, Webhooks, Payment Gateways (M-Pesa Daraja), USSD
+* **Frontend & Mobile:** React, Vite, HTML5/CSS3, Tailwind CSS, Bootstrap, Kotlin, Jetpack Compose, Flutter, React Native (Expo)
+* **Data, MEL & GIS:** MySQL, SQLite, Redis, Power BI, KoboToolbox / Kobo Collect / ODK, Veritree, Leaflet GIS
+* **Infrastructure & Security:** Microsoft 365, SharePoint, Google Workspace, Windows Server, Linux, Cisco Meraki, Cisco Networks, FreeRADIUS, MikroTik RouterOS, cPanel, RBAC, 2FA, Disaster Recovery & IT Governance (SOPs/SLAs)
 
 ---
 
 ### Connect
 
 * 🌐 Portfolio & Live Demos: [enkishaa.co.ke](https://enkishaa.co.ke)
-* ✉️ Email: [info@enkishaa.co.ke](mailto:info@enkishaa.co.ke)
+* 💼 LinkedIn: [linkedin.com/in/abraham-mutea-0162349a](https://www.linkedin.com/in/abraham-mutea-0162349a)
+* ✉️ Email: [info@enkishaa.co.ke](mailto:info@enkishaa.co.ke) · [muteaabraham@gmail.com](mailto:muteaabraham@gmail.com)
 * 📍 Nairobi, Kenya (UTC+3)
